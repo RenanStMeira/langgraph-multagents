@@ -1,0 +1,11 @@
+langgraph==0.4.7
+firecrawl-py==2.7.0
+dotenv==0.9.9
+langchain_community==0.3.24
+langchain==0.3.25
+langchain-core==0.3.61
+langchain-openai==0.3.18
+google-generativeai
+langgraph-api==0.2.34
+langgraph-cli==0.2.10
+sympy
